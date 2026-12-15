@@ -4,7 +4,7 @@ Since this is just an optimization step, we can safely skip it for our builds.
 
 --- a/scripts/postinstall.js	2026-02-24 10:45:08.101842606 +0100
 +++ b/scripts/postinstall.js	2026-02-24 10:45:20.385763092 +0100
-@@ -147,9 +147,6 @@
+@@ -162,9 +162,6 @@
    // run `npm install` in ./app with Electron NPM config
    await npm(`install --no-audit`, { cwd: './app', env: 'electron' });
  
