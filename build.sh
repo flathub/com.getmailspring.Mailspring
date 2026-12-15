@@ -39,7 +39,7 @@ echo "Building mailsync..."
 cd "$SRC_DIR/mailsync"
 mkdir -p build
 cd build
-cmake ..
+cmake .. -DSTATIC_RUNTIME=OFF
 cmake --build . --target mailsync
 cp ./mailsync "$SRC_DIR/app/mailsync"
 

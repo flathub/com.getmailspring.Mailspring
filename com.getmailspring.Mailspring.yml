@@ -149,13 +149,12 @@ modules:
     sources:
       - type: git
         url: https://github.com/Foundry376/Mailspring.git
-        tag: 1.26.2
-        commit: 4de23b01338843c07615238d12de1931ff54680c
+        tag: 2.0.2
+        commit: 17058b9f49d43f914c4c327d1f1c3c400b5f92aa
       - type: file
         path: build.sh
       - type: patch
         paths:
-          - patches/mailsync-cmake.patch
           - patches/mailspring-postinstall.patch
           - patches/mailspring-build.patch
       - type: file
