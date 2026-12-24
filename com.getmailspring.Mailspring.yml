@@ -149,8 +149,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/Foundry376/Mailspring.git
-        tag: 2.0.2
-        commit: 17058b9f49d43f914c4c327d1f1c3c400b5f92aa
+        tag: 2.0.3
+        commit: c1b76cb4f8e04be963a77c6249ce17207964c2d7
       - type: file
         path: build.sh
       - type: patch
